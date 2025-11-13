@@ -1,0 +1,1 @@
+export { default as WalletModuleService } from "./wallet-service"

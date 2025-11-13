@@ -1,0 +1,1 @@
+export { default as ProductTypeConfig } from "./product-type-config"

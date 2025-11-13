@@ -1,0 +1,1 @@
+export { default as DigitalProductModuleService } from "./digital-product-service"
