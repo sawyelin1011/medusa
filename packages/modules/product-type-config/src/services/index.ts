@@ -1,0 +1,1 @@
+export { default as ProductTypeConfigModuleService } from "./product-type-config-service"
